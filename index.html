@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- Allows special characters and emojis -->
+  <meta charset="UTF-8">
+
+  <!-- Makes the page scale correctly on phones -->
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Todo App</title>
+
+  <!-- Connects HTML to the CSS file -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- Main app container -->
+  <div class="container">
+
+    <!-- Small preset box in corner -->
+                  <!-- <div class="preset-box"> -->
+                  <!---->
+                  <!--   <h3>Presets</h3> -->
+                  <!---->
+                  <!--   <!-- These buttons do nothing yet --> -->
+                  <!--   <button>School</button> -->
+                  <!---->
+                  <!--   <button>Groceries</button> -->
+                  <!---->
+                  <!--   <button>Work</button> -->
+                  <!---->
+                  <!-- </div> -->
+
+    <h1>Todo List</h1>
+
+    <!-- Row containing input + add button -->
+    <div class="input-row">
+
+      <!-- User types task here -->
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Add a task..."
+      >
+
+      <!-- Runs addTask() when clicked -->
+      <button onclick="addTask()">
+        Add
+      </button>
+
+    </div>
+
+    <!-- Tasks get inserted here dynamically -->
+    <ul id="taskList"></ul>
+
+  </div>
+
+  <!-- Connects HTML to JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
