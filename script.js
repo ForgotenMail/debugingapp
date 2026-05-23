@@ -1,14 +1,42 @@
 // Adds a new task
-function addTask() {
+function LoadSchool() {
+  addTask("Do Homework ");
+  addTask("Find A Girlfriend");
+  addTask("Talk to Parents about failing english");
+}
 
-  // Finds the text input
-  const input =
-    document.getElementById("taskInput");
+function LoadGroceries() {
+  addTask("Go To store");
+  addTask("Get Lettuce");
+  addTask("Get another girlfriend");
+}
 
-  // Gets the text the user typed
-  const text =
-    input.value.trim();
+function LoadWork() {
+  addTask("Stop Hitting on Secretary");
+  addTask("Stop Hitting on Boss");
+  addTask("Start hitting on some coworkers");
+  addTask("Find Yet Another Girlfriend");
 
+}
+
+function addTask(taskText) {
+    let text;
+
+      // If text passed in directly
+      if (taskText) {
+
+        text = taskText;
+
+      } else {
+
+        // Otherwise read from input box
+        const input =
+          document.getElementById("taskInput");
+
+        text = input.value.trim();
+
+        input.value = "";
+      }
   // Stops empty tasks
   if (text === "") return;
 
@@ -67,5 +95,8 @@ function addTask() {
     .appendChild(li);
 
   // Clears the input box
+  const input =
+  document.getElementById("taskInput");
+
   input.value = "";
 }
